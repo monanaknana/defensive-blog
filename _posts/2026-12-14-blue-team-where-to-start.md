@@ -24,7 +24,7 @@ I hope you enjoy it!
 
 ### what is Blue team?
 
-![image.png](/defensive-blog/assets/img/blue-team/032f8fcd27eb.png)
+![image.png](/assets/img/blue-team/032f8fcd27eb.png)
 
 I was literally like him in the meme. 😂
 
@@ -84,7 +84,7 @@ official link: https://kc7cyber.com/
 
 If you have absolutely no idea where to start, I would really recommend trying KC7 first.
 
-![image.png](/defensive-blog/assets/img/blue-team/d63e742421a5.png)
+![image.png](/assets/img/blue-team/d63e742421a5.png)
 
 ##### **But why KC7?**
 
@@ -116,15 +116,15 @@ But don't worry if you have never heard of KQL before. You don't need to master 
 
 When I registered, I was greeted with something like this:
 
-![image.png](/defensive-blog/assets/img/blue-team/8e541d87d802.png)
+![image.png](/assets/img/blue-team/8e541d87d802.png)
 
 You don't need to worry too much about where to begin. You can start with the introductory security investigation.
 
-![image.png](/defensive-blog/assets/img/blue-team/29be0533472c.png)
+![image.png](/assets/img/blue-team/29be0533472c.png)
 
 You can also explore different games or follow a career path.
 
-![image.png](/defensive-blog/assets/img/blue-team/f5bb4228468b.png)
+![image.png](/assets/img/blue-team/f5bb4228468b.png)
 
 Personally, I like having a structured learning path because sometimes I don't know what I should learn next.
 
@@ -142,11 +142,11 @@ After exploring KC7, you might already have a general idea of how a security inv
 
 So, what's next?
 
-![image.png](/defensive-blog/assets/img/blue-team/bc296c1fb224.png)
+![image.png](/assets/img/blue-team/bc296c1fb224.png)
 
 What I did was explore Blue Team Labs Online, also known as BTLO.
 
-![image.png](/defensive-blog/assets/img/blue-team/b77baae75eb5.png)
+![image.png](/assets/img/blue-team/b77baae75eb5.png)
 
 BTLO provides practical cybersecurity challenges and investigations where you can explore different areas of defensive cybersecurity.
 
@@ -185,7 +185,7 @@ official link: https://cyberdefenders.org/
 
 Another platform that I would recommend exploring is CyberDefenders.
 
-![image.png](/defensive-blog/assets/img/blue-team/2a2535d891e7.png)
+![image.png](/assets/img/blue-team/2a2535d891e7.png)
 
 CyberDefenders provides hands-on cybersecurity labs that allow you to practise your investigation skills through realistic scenarios.
 
@@ -254,7 +254,7 @@ If you encounter a malware sample, do not execute it on your personal computer. 
 
 ### **DO I NEED TO LEARN ALL THESE TOOLS FIRST?**
 
-![image.png](/defensive-blog/assets/img/blue-team/b83fb5880550.png)
+![image.png](/assets/img/blue-team/b83fb5880550.png)
 
 **NO!**
 
@@ -336,6 +336,6 @@ That's part of the process.
 > Start with one investigation, one tool, and one question at a time.
 > 
 
-![image.png](/defensive-blog/assets/img/blue-team/67fcf8072f46.png)
+![image.png](/assets/img/blue-team/67fcf8072f46.png)
 
 Stay curious, keep exploring, and enjoy the learning process. And happy embekk - mona
