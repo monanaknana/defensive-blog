@@ -21,7 +21,7 @@ I hope you enjoy it!
 
 ### LETS BEGIN!
 
-### what is Blue team?
+#### what is Blue team?
 
 ![image.png](/assets/img/blue-team/032f8fcd27eb.png)
 
