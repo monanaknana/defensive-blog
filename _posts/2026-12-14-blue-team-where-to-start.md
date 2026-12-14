@@ -219,7 +219,7 @@ You don't necessarily have to complete KC7 and BTLO before exploring CyberDefend
 
 ---
 
-#### HOW DO I KNOW WHICH TOOL TO USE?
+### HOW DO I KNOW WHICH TOOL TO USE?
 
 Here is a simple cheat sheet that might help you when doing Blue Team labs.
 
@@ -244,7 +244,7 @@ These are just starting points. There are many other tools that can help you ana
 
 ---
 
-#### **Learn with a purpose.**
+### **Learn with a purpose.**
 
 The objective is not to memorize every cybersecurity tool but to understand how to investigate and solve problems.
 
@@ -252,7 +252,7 @@ If you encounter a malware sample, do not execute it on your personal computer. 
 
 ---
 
-#### **DO I NEED TO LEARN ALL THESE TOOLS FIRST?**
+### **DO I NEED TO LEARN ALL THESE TOOLS FIRST?**
 
 ![image.png](/defensive-blog/assets/img/blue-team/b83fb5880550.png)
 
@@ -278,7 +278,7 @@ For example:
 
 ---
 
-#### MY SUGGESTED LEARNING PATH
+### MY SUGGESTED LEARNING PATH
 
 | Stage | Focus |
 | --- | --- |
@@ -297,9 +297,9 @@ You can always adjust it according to your interests and learning pace.
 
 ---
 
-#### **ADDITIONAL READING RESOURCES**
+### **ADDITIONAL READING RESOURCES**
 
-##### **1. Blogs & Articles**
+#### **1. Blogs & Articles**
 
 | Resource | What you can learn | Link |
 | --- | --- | --- |
@@ -308,7 +308,7 @@ You can always adjust it according to your interests and learning pace.
 | The DFIR Report | Real-world incident investigations | `https://thedfirreport.com/` |
 | Blue Team Toolkit | Investigation techniques and tools | `https://blueteam.ryanheavican.com/` |
 
-##### **2. Technical References**
+#### **2. Technical References**
 
 | Resource | What you can learn | Link |
 | --- | --- | --- |
@@ -320,7 +320,7 @@ You can always adjust it according to your interests and learning pace.
 
 ---
 
-#### FINAL WORDS
+### FINAL WORDS
 
 If you are interested in Blue Team but don't know where to start, I hope this blog gives you some direction.
 
