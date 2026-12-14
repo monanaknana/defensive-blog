@@ -1,9 +1,10 @@
 ---
-title: "Blue Team: Where to Start"
+title: "Blue Team: Where to Start?"
 date: 2026-12-13
 categories: [Blue Team, Fundamentals]
 tags: [blue-team, cybersecurity]
 toc: true
+image: /assets/img/blue-team/banner.png
 ---
 
 
@@ -21,7 +22,7 @@ I hope you enjoy it!
 
 ### LETS BEGIN!
 
-#### what is Blue team?
+#### What is Blue team?
 
 ![image.png](/assets/img/blue-team/032f8fcd27eb.png)
 
