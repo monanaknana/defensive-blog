@@ -20,9 +20,9 @@ I hope you enjoy it!
 
 ---
 
-# LETS BEGIN!
+### LETS BEGIN!
 
-# what is Blue team?
+### what is Blue team?
 
 ![image.png](/defensive-blog/assets/img/blue-team/032f8fcd27eb.png)
 
@@ -36,7 +36,7 @@ In simpler words, imagine someone trying to break into your house.
 
 The Red Team plays the role of someone trying to break in to test your security, while the Blue Team is responsible for protecting the house, detecting suspicious activities, investigating what happened, and preventing further damage.
 
-# **What does a Blue Team actually do?**
+#### **What does a Blue Team actually do?**
 
 Blue Team is not just about monitoring alerts or looking at logs.
 
@@ -65,7 +65,7 @@ You don't have to decide which area you want to specialize in right now. Explore
 
 ---
 
-# WHERE TO START?
+### WHERE TO START?
 
 One of the biggest questions I had when I first started was:
 
@@ -76,7 +76,7 @@ There are so many tools, platforms, courses and certifications available that it
 
 So, here are some platforms that I explored and would recommend to someone who is just getting started.
 
-## 1. KC7
+#### 1. KC7
 
 ```jsx
 official link: https://kc7cyber.com/
@@ -86,7 +86,7 @@ If you have absolutely no idea where to start, I would really recommend trying K
 
 ![image.png](/defensive-blog/assets/img/blue-team/d63e742421a5.png)
 
-## **But why KC7?**
+##### **But why KC7?**
 
 KC7 introduces you to cybersecurity investigations in a fun and interactive way.
 
@@ -103,7 +103,7 @@ But don't worry if you have never heard of KQL before. You don't need to master 
 
  
 
-## what KC7 offer?
+#### what KC7 offer?
 
 - Basic security investigation.
 - Log analysis.
@@ -112,7 +112,7 @@ But don't worry if you have never heard of KQL before. You don't need to master 
 - Connecting different pieces of evidence.
 - Developing an investigation mindset.
 
-## **How do you get started?**
+#### **How do you get started?**
 
 When I registered, I was greeted with something like this:
 
@@ -132,7 +132,7 @@ Having something to guide me makes the learning process much easier.
 
 ---
 
-## 2. BTLO (Blue Team Labs online)
+#### 2. BTLO (Blue Team Labs online)
 
 ```jsx
 official link: https://blueteamlabs.online/
@@ -158,7 +158,7 @@ You can explore challenges related to:
 - Threat Intelligence
 - Reverse Engineering
 
-### Why would I recommend BTLO?
+##### Why would I recommend BTLO?
 
 Unlike guided investigations, some challenges require you to figure things out independently.
 
@@ -177,7 +177,7 @@ Don't worry if you don't know which tool to use at first. Searching, reading doc
 
 ---
 
-## 3. Cyberdefenders
+#### 3. Cyberdefenders
 
 ```jsx
 official link: https://cyberdefenders.org/
@@ -198,7 +198,7 @@ You may encounter different types of evidence, such as:
 - Phishing emails.
 - Malware samples.
 
-## **Why CyberDefenders?**
+##### **Why CyberDefenders?**
 
 It gives you an opportunity to explore investigations in more depth.
 
@@ -219,7 +219,7 @@ You don't necessarily have to complete KC7 and BTLO before exploring CyberDefend
 
 ---
 
-# HOW DO I KNOW WHICH TOOL TO USE?
+#### HOW DO I KNOW WHICH TOOL TO USE?
 
 Here is a simple cheat sheet that might help you when doing Blue Team labs.
 
@@ -244,7 +244,7 @@ These are just starting points. There are many other tools that can help you ana
 
 ---
 
-# **Learn with a purpose.**
+#### **Learn with a purpose.**
 
 The objective is not to memorize every cybersecurity tool but to understand how to investigate and solve problems.
 
@@ -252,7 +252,7 @@ If you encounter a malware sample, do not execute it on your personal computer. 
 
 ---
 
-# **DO I NEED TO LEARN ALL THESE TOOLS FIRST?**
+#### **DO I NEED TO LEARN ALL THESE TOOLS FIRST?**
 
 ![image.png](/defensive-blog/assets/img/blue-team/b83fb5880550.png)
 
@@ -278,7 +278,7 @@ For example:
 
 ---
 
-# MY SUGGESTED LEARNING PATH
+#### MY SUGGESTED LEARNING PATH
 
 | Stage | Focus |
 | --- | --- |
@@ -297,9 +297,9 @@ You can always adjust it according to your interests and learning pace.
 
 ---
 
-# **ADDITIONAL READING RESOURCES**
+#### **ADDITIONAL READING RESOURCES**
 
-## **1. Blogs & Articles**
+##### **1. Blogs & Articles**
 
 | Resource | What you can learn | Link |
 | --- | --- | --- |
@@ -308,7 +308,7 @@ You can always adjust it according to your interests and learning pace.
 | The DFIR Report | Real-world incident investigations | `https://thedfirreport.com/` |
 | Blue Team Toolkit | Investigation techniques and tools | `https://blueteam.ryanheavican.com/` |
 
-## **2. Technical References**
+##### **2. Technical References**
 
 | Resource | What you can learn | Link |
 | --- | --- | --- |
@@ -320,7 +320,7 @@ You can always adjust it according to your interests and learning pace.
 
 ---
 
-# FINAL WORDS
+#### FINAL WORDS
 
 If you are interested in Blue Team but don't know where to start, I hope this blog gives you some direction.
 
