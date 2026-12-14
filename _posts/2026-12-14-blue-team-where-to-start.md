@@ -1,12 +1,11 @@
 ---
 title: "Blue Team: Where to Start"
-date: 2026-12-14 00:00:00 +0800
+date: 2026-12-13
 categories: [Blue Team, Fundamentals]
-tags: [blue-team, cybersecurity, beginner]
+tags: [blue-team, cybersecurity]
 toc: true
 ---
 
-Text: A beginner's guide by someone who is still learning.
 
 Hi!
 
